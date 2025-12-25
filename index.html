@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="YK (Youth KayaKalp) - Age-reversing Ayurvedic skincare. Experience the timeless power of nature for eternal youth.">
+    <title>YK | Youth KayaKalp Skincare</title>
+
+    <!-- Design System & Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/Logo.png
+    ">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-panel">
+        <div class="logo">
+            <a href="#"><img src="assets/Logo.png" alt="YK Youth KayaKalp Logo"></a>
+        </div>
+        <ul class="nav-links">
+            <!-- Shop All -->
+            <li class="nav-item">
+                <a href="shop.html">Shop All <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?cat=new" class="dropdown-item">New Arrivals</a>
+                    <a href="shop.html?cat=best" class="dropdown-item">Best Sellers</a>
+                    <a href="shop.html?cat=bundles" class="dropdown-item">Bundles</a>
+                </div>
+            </li>
+
+            <!-- By Skin Type -->
+            <li class="nav-item">
+                <a href="#">Skin Type <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?type=oily" class="dropdown-item">Oily Skin</a>
+                    <a href="shop.html?type=dry" class="dropdown-item">Dry Skin</a>
+                    <a href="shop.html?type=sensitive" class="dropdown-item">Sensitive</a>
+                    <a href="shop.html?type=normal" class="dropdown-item">Normal</a>
+                </div>
+            </li>
+
+            <!-- By Concern -->
+            <li class="nav-item">
+                <a href="#">Concern <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?concern=acne" class="dropdown-item">Acne & Blemishes</a>
+                    <a href="shop.html?concern=aging" class="dropdown-item">Anti-Aging</a>
+                    <a href="shop.html?concern=pigment" class="dropdown-item">Pigmentation</a>
+                    <a href="shop.html?concern=glow" class="dropdown-item">Dullness & Glow</a>
+                </div>
+            </li>
+
+            <!-- By Product -->
+            <li class="nav-item">
+                <a href="#">Product <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?cat=cleanser" class="dropdown-item">Cleansers</a>
+                    <a href="shop.html?cat=serum" class="dropdown-item">Serums</a>
+                    <a href="shop.html?cat=moisturizer" class="dropdown-item">Moisturizers</a>
+                    <a href="shop.html?cat=spf" class="dropdown-item">Sun Protection</a>
+                </div>
+            </li>
+
+            <!-- Kits -->
+            <li class="nav-item">
+                <a href="#">Kits <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?kit=morning" class="dropdown-item">Morning Routine</a>
+                    <a href="shop.html?kit=acne" class="dropdown-item">Anti-Acne Set</a>
+                </div>
+            </li>
+
+            <li class="nav-item"><a href="#about">Story</a></li>
+        </ul>
+        <div class="nav-actions">
+            <!-- Cart Icon Button -->
+            <a href="cart.html" class="cart-icon-btn" aria-label="View Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span class="cart-badge" id="cart-count">0</span>
+            </a>
+            <a href="shop.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.9rem;">Shop</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section class="hero-minimal container">
+        <div class="hero-min-content">
+            <span class="hero-badge">100% Ayurvedic</span>
+            <h1 class="hero-min-title">Timeless Beauty.<br>Rooted in Nature.</h1>
+            <p class="hero-min-subtitle">100% Herbal, Chemical-Free Ayurvedic Skincare.</p>
+            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        </div>
+        <div class="hero-min-visual">
+            <img src="assets/hero_product.png" alt="YK Skincare Hero" class="hero-img-single">
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-badges container">
+        <div class="badge-item">
+            <div class="badge-icon">🌿</div>
+            <span>100% Herbal</span>
+        </div>
+        <div class="badge-item">
+            <div class="badge-icon">🚫</div>
+            <span>Chemical-Free</span>
+        </div>
+        <div class="badge-item">
+            <div class="badge-icon">🐰</div>
+            <span>Cruelty-Free</span>
+        </div>
+    </section>
+
+
+    <!-- Best Sellers Section Placeholder -->
+    <section id="best-sellers" class="best-sellers-section container">
+        <div class="section-header">
+            <h2 class="section-title">Our Most Loved</h2>
+            <p class="section-subtitle">Customer favorites for glowing skin.</p>
+        </div>
+        <div class="product-grid" id="best-seller-grid">
+            <!-- 1. Kumkumadi Tailam -->
+            <div class="product-card glass-panel" data-id="3" data-name="Kumkumadi Tailam" data-price="75.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Kumkumadi Tailam"
+                        style="filter: hue-rotate(10deg) saturate(1.2);">
+                    <span class="tag">Best Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3>Kumkumadi Tailam</h3>
+                    <p class="price">$75.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Anti-Aging</span>
+                        <span class="detail-badge">Glow</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Saffron, Sandalwood, Goat Milk.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 2. Saffron Night Cream -->
+            <div class="product-card glass-panel" data-id="6" data-name="Saffron Night Cream" data-price="65.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Saffron Night Cream" style="filter: hue-rotate(0deg);">
+                    <span class="tag" style="background: #884EA0;">Night Repair</span>
+                </div>
+                <div class="product-info">
+                    <h3>Saffron Night Cream</h3>
+                    <p class="price">$65.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Mature</span>
+                        <span class="detail-badge">Restore</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Kashmiri Saffron, Almond Oil.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 3. Vitamin C Serum -->
+            <div class="product-card glass-panel" data-id="4" data-name="Vitamin C Brightening Serum" data-price="55.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Vitamin C Brightening Serum"
+                        style="filter: hue-rotate(40deg) brightness(1.1);">
+                </div>
+                <div class="product-info">
+                    <h3>Vit C Brightening Serum</h3>
+                    <p class="price">$55.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Dull Skin</span>
+                        <span class="detail-badge">Brighten</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> 15% L-Ascorbic Acid, Ferulic Acid.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 4. Turmeric Glow Mask -->
+            <div class="product-card glass-panel" data-id="10" data-name="Turmeric Glow Mask" data-price="42.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Turmeric Glow Mask"
+                        style="filter: hue-rotate(50deg) saturate(3);">
+                </div>
+                <div class="product-info">
+                    <h3>Turmeric Glow Mask</h3>
+                    <p class="price">$42.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Dull Skin</span>
+                        <span class="detail-badge">Radiance</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Wild Turmeric, Honey, Yogurt.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-container" style="text-align: center; margin-top: 40px;">
+            <a href="shop.html" class="btn-link">View All Products &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section id="ingredients" class="ingredients-section container"
+        style="background: #FDFBF8; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+        <div class="section-header">
+            <span class="hero-badge">Pure Origins</span>
+            <h2 class="section-title">Rooted in Nature</h2>
+            <p class="section-subtitle">Three potent ingredients that defined ancient beauty.</p>
+        </div>
+
+        <div class="ingredients-grid-focused">
+            <!-- Ingredient 1: Multani Mitti -->
+            <div class="ing-card-focused">
+                <div class="ing-visual-focused">
+                    <img src="assets/ing-clay.png" alt="Multani Mitti">
+                </div>
+                <h3>Multani Mitti</h3>
+                <span>Fuller's Earth</span>
+                <p>Mined from riverbeds, this mineral-rich clay draws out impurities and cools the skin instantly.</p>
+            </div>
+
+            <!-- Ingredient 2: Haldi -->
+            <div class="ing-card-focused">
+                <div class="ing-visual-focused">
+                    <img src="assets/ing-root.png" alt="Haldi (Turmeric)">
+                </div>
+                <h3>Haldi</h3>
+                <span>Turmeric</span>
+                <p>The golden spice of life. A powerful anti-inflammatory that brightens tone and heals blemishes.</p>
+            </div>
+
+            <!-- Ingredient 3: Neem -->
+            <div class="ing-card-focused">
+                <div class="ing-visual-focused">
+                    <img src="assets/ing-neem.png" alt="Neem">
+                </div>
+                <h3>Neem</h3>
+                <span>Indian Lilac</span>
+                <p>The village pharmacy. Its antibacterial properties form a protective shield against acne and
+                    pollutants.</p>
+            </div>
+            <!-- Rituals Section -->
+            <section class="rituals-section container" style="text-align: center; padding: 100px 0;">
+                <div class="section-header">
+                    <span class="hero-badge">The Routine</span>
+                    <h2 class="section-title">Your Daily Ritual</h2>
+                </div>
+                <div class="rituals-steps"
+                    style="display: flex; justify-content: center; gap: 80px; margin-top: 50px; flex-wrap: wrap;">
+                    <div class="ritual-step">
+                        <div class="step-number">01</div>
+                        <h3>Cleanse</h3>
+                        <p>Purify with Neem to remove toxins.</p>
+                    </div>
+                    <div class="ritual-step">
+                        <div class="step-number">02</div>
+                        <h3>Treat</h3>
+                        <p>Target concerns with potent serums.</p>
+                    </div>
+                    <div class="ritual-step">
+                        <div class="step-number">03</div>
+                        <h3>Hydrate</h3>
+                        <p>Seal moisture with Saffron cream.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reviews Section -->
+            <section class="reviews-section container"
+                style="background: var(--color-bg-start); padding: 100px 0; border-top: 1px solid var(--border-light);">
+                <div class="section-header">
+                    <h2 class="section-title">Loved by Thousands</h2>
+                </div>
+                <div class="reviews-grid"
+                    style="display: flex; justify-content: center; gap: 40px; margin-top: 50px; flex-wrap: wrap;">
+                    <div class="review-card glass-panel" style="padding: 30px; max-width: 350px;">
+                        <div class="stars" style="color: var(--color-terracotta); margin-bottom: 15px;">★★★★★</div>
+                        <p style="font-style: italic; margin-bottom: 20px;">"The Kumkumadi Tailam changed my skin in
+                            just 2 weeks. The glow is real!"</p>
+                        <h4 style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">— Ananya R.</h4>
+                    </div>
+                    <div class="review-card glass-panel" style="padding: 30px; max-width: 350px;">
+                        <div class="stars" style="color: var(--color-terracotta); margin-bottom: 15px;">★★★★★</div>
+                        <p style="font-style: italic; margin-bottom: 20px;">"Finally, a brand that feels truly premium
+                            and works for Indian skin. Love it."</p>
+                        <h4 style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">— Priya S.</h4>
+                    </div>
+                    <div class="review-card glass-panel" style="padding: 30px; max-width: 350px;">
+                        <div class="stars" style="color: var(--color-terracotta); margin-bottom: 15px;">★★★★★</div>
+                        <p style="font-style: italic; margin-bottom: 20px;">"Minimal steps, maximum results. The Saffron
+                            Night Cream is a holy grail."</p>
+                        <h4 style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">— Meera K.</h4>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer style="background: var(--color-text-main); color: white; padding: 60px 0;">
+                <div class="container"
+                    style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px;">
+                    <div class="footer-col" style="flex: 1; min-width: 250px;">
+                        <img src="assets/Logo.png" alt="YK Logo"
+                            style="filter: invert(1); width: 80px; margin-bottom: 20px;">
+                        <p style="color: #999; line-height: 1.6;">Timeless Ayurvedic <br>skincare for the modern soul.
+                        </p>
+                    </div>
+                    <div class="footer-col" style="flex: 1; min-width: 150px;">
+                        <h4 style="text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px;">Shop</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><a href="shop.html"
+                                    style="color: #999; text-decoration: none;">All Products</a></li>
+                            <li style="margin-bottom: 10px;"><a href="shop.html?cat=new"
+                                    style="color: #999; text-decoration: none;">New Arrivals</a></li>
+                            <li style="margin-bottom: 10px;"><a href="shop.html?cat=best"
+                                    style="color: #999; text-decoration: none;">Best Sellers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col" style="flex: 1; min-width: 150px;">
+                        <h4 style="text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px;">Support</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><a href="#"
+                                    style="color: #999; text-decoration: none;">Contact Us</a></li>
+                            <li style="margin-bottom: 10px;"><a href="#"
+                                    style="color: #999; text-decoration: none;">Shipping</a></li>
+                            <li style="margin-bottom: 10px;"><a href="#"
+                                    style="color: #999; text-decoration: none;">Returns</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col" style="flex: 1; min-width: 250px;">
+                        <h4 style="text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px;">Stay Connected
+                        </h4>
+                        <p style="color: #999; margin-bottom: 20px;">Join our newsletter for exclusive offers.</p>
+                        <div class="newsletter-form" style="display: flex; gap: 10px;">
+                            <input type="email" placeholder="Your Email"
+                                style="padding: 10px; border: 1px solid #444; background: transparent; color: white; flex: 1;">
+                            <button class="btn btn-primary" style="padding: 10px 20px;">Join</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="container"
+                    style="border-top: 1px solid #333; margin-top: 40px; padding-top: 20px; text-align: center; color: #666; font-size: 0.8rem;">
+                    &copy; 2025 Youth KayaKalp. All rights reserved.
+                </div>
+            </footer>

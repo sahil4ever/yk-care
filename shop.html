@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop Sattva Skincare - Handcrafted Ayurvedic products.">
+    <title>Shop | YK Skincare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/Logo.png">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-panel">
+        <div class="logo">
+            <a href="index.html"><img src="assets/Logo.png" alt="YK Youth KayaKalp Logo"></a>
+        </div>
+        <ul class="nav-links">
+            <!-- Shop All -->
+            <li class="nav-item">
+                <a href="shop.html">Shop All <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?cat=new" class="dropdown-item">New Arrivals</a>
+                    <a href="shop.html?cat=best" class="dropdown-item">Best Sellers</a>
+                    <a href="shop.html?cat=bundles" class="dropdown-item">Bundles</a>
+                </div>
+            </li>
+
+            <!-- By Skin Type -->
+            <li class="nav-item">
+                <a href="#">Skin Type <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?type=oily" class="dropdown-item">Oily Skin</a>
+                    <a href="shop.html?type=dry" class="dropdown-item">Dry Skin</a>
+                    <a href="shop.html?type=sensitive" class="dropdown-item">Sensitive</a>
+                    <a href="shop.html?type=normal" class="dropdown-item">Normal</a>
+                </div>
+            </li>
+
+            <!-- By Concern -->
+            <li class="nav-item">
+                <a href="#">Concern <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?concern=acne" class="dropdown-item">Acne & Blemishes</a>
+                    <a href="shop.html?concern=aging" class="dropdown-item">Anti-Aging</a>
+                    <a href="shop.html?concern=pigment" class="dropdown-item">Pigmentation</a>
+                    <a href="shop.html?concern=glow" class="dropdown-item">Dullness & Glow</a>
+                </div>
+            </li>
+
+            <!-- By Product -->
+            <li class="nav-item">
+                <a href="#">Product <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?cat=cleanser" class="dropdown-item">Cleansers</a>
+                    <a href="shop.html?cat=serum" class="dropdown-item">Serums</a>
+                    <a href="shop.html?cat=moisturizer" class="dropdown-item">Moisturizers</a>
+                    <a href="shop.html?cat=spf" class="dropdown-item">Sun Protection</a>
+                </div>
+            </li>
+
+            <!-- Kits -->
+            <li class="nav-item">
+                <a href="#">Kits <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg></a>
+                <div class="dropdown-menu">
+                    <a href="shop.html?kit=morning" class="dropdown-item">Morning Routine</a>
+                    <a href="shop.html?kit=acne" class="dropdown-item">Anti-Acne Set</a>
+                </div>
+            </li>
+
+            <li class="nav-item"><a href="index.html#about">Story</a></li>
+        </ul>
+        <div class="nav-actions">
+            <!-- Cart Icon Button -->
+            <a href="cart.html" class="cart-icon-btn" aria-label="View Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span class="cart-badge" id="cart-count">0</span>
+            </a>
+            <a href="shop.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.9rem;">Shop</a>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section container" style="padding-top: 150px;">
+        <div class="section-header">
+            <span class="hero-badge">Our Collection</span>
+            <h2 class="section-title">Shop Signature Blends</h2>
+            <p class="section-subtitle">Handcrafted formulations for rejuvenation and radiance.</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- 1. Cleansers -->
+            <div class="product-card glass-panel" data-id="1" data-name="Neem Purifying Face Wash" data-price="24.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Neem Purifying Face Wash"
+                        style="filter: hue-rotate(120deg) brightness(0.9);">
+                    <span class="tag" style="background: var(--color-green-deep);">Purifying</span>
+                </div>
+                <div class="product-info">
+                    <h3>Neem Purifying Wash</h3>
+                    <p class="price">$24.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Oily/Acne</span>
+                        <span class="detail-badge">Detox</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Neem Leaf, Turmeric, Tea Tree Oil.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="2" data-name="Rose Hydrating Toner" data-price="28.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Rose Hydrating Toner" style="filter: hue-rotate(300deg);">
+                </div>
+                <div class="product-info">
+                    <h3>Rose Hydrating Toner</h3>
+                    <p class="price">$28.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">All Types</span>
+                        <span class="detail-badge">Hydrate</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Kannauj Rose Water, Aloe Vera.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 2. Serums -->
+            <div class="product-card glass-panel" data-id="3" data-name="Kumkumadi Tailam" data-price="75.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Kumkumadi Tailam"
+                        style="filter: hue-rotate(10deg) saturate(1.2);">
+                    <span class="tag">Best Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3>Kumkumadi Tailam</h3>
+                    <p class="price">$75.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Anti-Aging</span>
+                        <span class="detail-badge">Glow</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Saffron, Sandalwood, Goat Milk.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="4" data-name="Vitamin C Brightening Serum" data-price="55.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Vitamin C Brightening Serum"
+                        style="filter: hue-rotate(40deg) brightness(1.1);">
+                </div>
+                <div class="product-info">
+                    <h3>Vit C Brightening Serum</h3>
+                    <p class="price">$55.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Dull Skin</span>
+                        <span class="detail-badge">Brighten</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> 15% L-Ascorbic Acid, Ferulic Acid.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="5" data-name="Hyaluronic Dew Drops" data-price="48.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Hyaluronic Dew Drops"
+                        style="filter: hue-rotate(190deg) brightness(1.2);">
+                    <span class="tag" style="background: #5DADE2;">Hydration</span>
+                </div>
+                <div class="product-info">
+                    <h3>Hyaluronic Dew Drops</h3>
+                    <p class="price">$48.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Dry Skin</span>
+                        <span class="detail-badge">Plump</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Multi-weight HA, Panthenol.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 3. Moisturizers -->
+            <div class="product-card glass-panel" data-id="6" data-name="Saffron Night Cream" data-price="65.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Saffron Night Cream" style="filter: hue-rotate(0deg);">
+                    <span class="tag" style="background: #884EA0;">Night Repair</span>
+                </div>
+                <div class="product-info">
+                    <h3>Saffron Night Cream</h3>
+                    <p class="price">$65.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Mature</span>
+                        <span class="detail-badge">Restore</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Kashmiri Saffron, Almond Oil.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="7" data-name="Day Radiance Cream" data-price="52.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Day Radiance Cream"
+                        style="filter: sepia(0.5) brightness(1.1);">
+                </div>
+                <div class="product-info">
+                    <h3>Day Radiance Cream</h3>
+                    <p class="price">$52.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">All Types</span>
+                        <span class="detail-badge">FPS 25</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Manjistha, Zinc Oxide, Vitamin E.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="8" data-name="Pure Aloe Gel" data-price="18.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Pure Aloe Gel"
+                        style="filter: hue-rotate(100deg) saturate(2);">
+                </div>
+                <div class="product-info">
+                    <h3>Pure Aloe Gel</h3>
+                    <p class="price">$18.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Sensitive</span>
+                        <span class="detail-badge">Soothe</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> 99% Organic Aloe Vera, Cucumber.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 4. Masks & Treatments -->
+            <div class="product-card glass-panel" data-id="9" data-name="Ageless Radiance Pack" data-price="45.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Ageless Radiance Pack"
+                        style="filter: grayscale(0.5) sepia(0.5);">
+                </div>
+                <div class="product-info">
+                    <h3>Multani Clay Mask</h3>
+                    <p class="price">$45.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Oily</span>
+                        <span class="detail-badge">Tighten</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Fuller's Earth, Licorice, Basil.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="10" data-name="Turmeric Glow Mask" data-price="42.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Turmeric Glow Mask"
+                        style="filter: hue-rotate(50deg) saturate(3);">
+                </div>
+                <div class="product-info">
+                    <h3>Turmeric Glow Mask</h3>
+                    <p class="price">$42.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Dull Skin</span>
+                        <span class="detail-badge">Radiance</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Wild Turmeric, Honey, Yogurt.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 5. Body & Hair -->
+            <div class="product-card glass-panel" data-id="11" data-name="Jasmine Body Oil" data-price="38.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Jasmine Body Oil"
+                        style="filter: hue-rotate(60deg) brightness(0.9);">
+                </div>
+                <div class="product-info">
+                    <h3>Jasmine Body Oil</h3>
+                    <p class="price">$38.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Dry Body</span>
+                        <span class="detail-badge">Relax</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Jasmine Absolut, Jojoba Oil.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="12" data-name="Sandalwood Body Scrub" data-price="35.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Sandalwood Body Scrub"
+                        style="filter: sepia(1) hue-rotate(-20deg);">
+                </div>
+                <div class="product-info">
+                    <h3>Sandalwood Body Scrub</h3>
+                    <p class="price">$35.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Rough Skin</span>
+                        <span class="detail-badge">Exfoliate</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Sandalwood Powder, Sugar Crystals.
+                    </p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- 6. Kits -->
+            <div class="product-card glass-panel" data-id="13" data-name="Morning Ritual Kit" data-price="85.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Morning Ritual Kit">
+                    <span class="tag" style="background: var(--color-gold);">Bundle Deal</span>
+                </div>
+                <div class="product-info">
+                    <h3>Morning Ritual Kit</h3>
+                    <p class="price">$85.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">3 Full Sizes</span>
+                        <span class="detail-badge">Save 15%</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Neem, Rose, Saffron.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-panel" data-id="14" data-name="Anti-Acne Solution Set" data-price="78.00"
+                data-img="assets/hero_product.png">
+                <div class="product-image">
+                    <img src="assets/hero_product.png" alt="Anti-Acne Solution Set" style="filter: hue-rotate(130deg);">
+                    <span class="tag" style="background: var(--color-green-deep);">Acne Safe</span>
+                </div>
+                <div class="product-info">
+                    <h3>Anti-Acne Solution</h3>
+                    <p class="price">$78.00</p>
+                </div>
+                <div class="product-overlay">
+                    <div class="overlay-details">
+                        <span class="detail-badge">Acne Prone</span>
+                        <span class="detail-badge">Clarify</span>
+                    </div>
+                    <p class="overlay-ingredients"><strong>Key Ingredients:</strong> Neem, Aloe, Salicylic Acid.</p>
+                    <button class="btn btn-primary btn-full add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script -->
+    <script src="main.js"></script>
+</body>
+
+</html>
